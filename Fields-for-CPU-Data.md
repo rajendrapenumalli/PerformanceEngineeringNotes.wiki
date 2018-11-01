@@ -28,5 +28,5 @@ CPU cycles that are spent dealing with hardware interrupts.
 #software interrupts 
 CPU cycles spent dealing with software-created interrupts such as system calls.
 
-# steal time
+#steal time
 The percentage of CPU cycles that a virtual CPU waits for a real CPU while the hypervisor is servicing another virtual processor.
