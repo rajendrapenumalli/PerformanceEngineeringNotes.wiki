@@ -1,0 +1,5 @@
+* top
+* sar
+* vmstats
+* free
+
