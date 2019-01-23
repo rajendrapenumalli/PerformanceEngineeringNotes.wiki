@@ -12,6 +12,12 @@
 ### GCLog Parsers
 1. GCViewer (Open source tool for parsing and analyzing GC log files)
 
+### Profilers
+* Three different allocation profilers in action: 
+1. hprof      (Bundled with the JDK)
+1. JVisualVM
+1. AProf. 
+
 
 ### References:
 1. https://github.com/chewiebug/GCViewer
