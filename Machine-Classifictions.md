@@ -5,6 +5,7 @@
 
 ### Keywords
 * tshirt Size
+* Cloud Instances
 
 ### References:
 https://javarevisited.blogspot.com/2013/04/what-is-maximum-heap-size-for-32-bit-64-JVM-Java-memory.html
