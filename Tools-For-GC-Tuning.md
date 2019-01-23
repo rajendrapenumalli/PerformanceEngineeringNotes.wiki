@@ -5,4 +5,13 @@
 1. JConsole
 1. JVisualVM (with a corresponding plugin installed). 
 1. Java Mission Control(JDK version >= 7u40)
+1. jstat
+1. GC Logs (Enabling GC Logging on Server)
 * All above tools are part of the standard JDK distribution, so getting started is easy. 
+
+### GCLog Parsers
+1. GCViewer (Open source tool for parsing and analyzing GC log files)
+
+
+### References:
+1. https://github.com/chewiebug/GCViewer
