@@ -1,0 +1,2 @@
+# Vertical Scalling
+# Horizontal Scalling
