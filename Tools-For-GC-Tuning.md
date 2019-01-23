@@ -1,3 +1,6 @@
+### JMX API
+* The most basic way to get GC-related information from the running JVM is via the standard JMX API. 
+
 ### Two of the most popular JMX clients are:
 1. JConsole
 1. JVisualVM (with a corresponding plugin installed). 
