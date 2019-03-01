@@ -126,3 +126,4 @@ java -jar -DmyProp="Hello World" myProgram.jar
 ### References:
 * https://dzone.com/articles/java-version-upgrades-gc-overview
 * https://www.cubrid.org/blog/how-to-tune-java-garbage-collection
+* https://dzone.com/articles/garbage-collection-a-brief-introduction?fromrel=true
