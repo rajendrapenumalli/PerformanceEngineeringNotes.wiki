@@ -55,6 +55,9 @@ Three main objectives of garbage collection :
 
 Not all the collectors perform those operations in the same way.
 
+
+
+
 ### Comparision of Collectors
 
 ![Comparision_of_collectors](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Comparision_of_collectors.png)
