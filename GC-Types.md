@@ -1,24 +1,17 @@
 ### Java Object Life Cycle
 ![Objectlifecycle](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/objectlifecycle.png)
 
-#### 1. Dog Object Creation
+#### 1. Dog Object Creation and 
 ```
-public Dog getDog(){
-Dog dog = new Dog(); // creation of Object Dog
-return dog;
-}
 
-```
-#### 2. In Use
-```
-Dog dog = new Dog();// Here dog is strong reference to Dog Object
+    Dog dog = new Dog(); // creation of Object Dog
 
-....
-//Creation of Dog Objects
-Dog dog = new Dog();
-Dog dog2 = new Dog();
-dog = null;// Object refereed by dog directly goes to Unreachable state
-}
+    ....
+    //Creation of Dog Objects
+    Dog dog = new Dog();
+    Dog dog2 = new Dog();
+    dog = null;// Object refereed by dog directly goes to Unreachable state
+    }
 ```
 
 
