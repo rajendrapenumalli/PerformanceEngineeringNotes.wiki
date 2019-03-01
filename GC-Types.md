@@ -14,8 +14,17 @@
     }
 ```
 
+#### Performance goals in regards of Garbage Collection:
+  1. Latency
+  1. Throughput
+  1. Capacity
 
+#### JVM Behavior in Under Different Memory Pressures:
+  1. Fast memory usage growth.
+  1. Medium memory usage growth.
+  1. Slow memory usage growth.
 
+#### Java Memory Pools
 
 
 
