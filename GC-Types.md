@@ -121,6 +121,19 @@ java -jar -DmyProp="Hello World" myProgram.jar
 * Full GC execution times
 * Minor GC execution timesl
 
+#### Common Debugging Utilities for Memory Leaks
+* Using the jhat Utility
+* Creating a Heap Dump
+* Obtaining a Heap Histogram on a Running Process
+* Obtaining a Heap Histogram at OutOfMemoryError
+* Monitoring the Number of Objects Pending Finalization
+* Third Party Memory Debuggers
+
+#### Common strategies for Debugging Memory Leak Issues
+* Identify Symptoms
+* Enable Verbose Garbage Collection
+* Enable Profiling
+* Analyze the Trace
 
 
 ### References:
