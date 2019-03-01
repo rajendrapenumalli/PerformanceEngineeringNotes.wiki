@@ -10,6 +10,13 @@ Three main objectives of garbage collection :
 
 Not all the collectors perform those operations in the same way.
 
+Three types of GC's:
+  1. Minor GC
+  1. Major GC
+  1. Full GC
+
+
+
 
 
 
