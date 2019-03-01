@@ -136,6 +136,16 @@ java -jar -DmyProp="Hello World" myProgram.jar
 * Analyze the Trace
 
 #### Java Memeory Exceptions Reasons
+1. lang.OutOfMemoryError: Java heap space
+1. lang.OutOfMemoryError: PermGen space
+1. lang.OutOfMemoryError: Kill process or sacrifice child
+1. lang.OutOfMemoryError: GC overhead limit exceeded
+1. lang.OutOfMemoryError: Metaspace
+1. lang.OutOfMemoryError: request bytes. Out of swap space?
+1. lang.OutOfMemoryError: unable to create new native thread
+1. lang.OutOfMemoryError: Requested array size exceeds VM limit
+
+
 
 ### References:
 * https://dzone.com/articles/java-version-upgrades-gc-overview
