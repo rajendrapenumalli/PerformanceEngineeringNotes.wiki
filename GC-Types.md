@@ -156,7 +156,21 @@ java -jar -DmyProp="Hello World" myProgram.jar
 * Java uses synchronization and locks to manage multi threading.
 * But synchronization can cause thread deadlocks, gridlocks and thread pool size issues.
 
-#### KeyWords:
+#### Keywords:
+* STW -Stop the World
+* Latency
+* Throughput
+* Thread
+* Stack
+* Heap
+* GC Log
+* GC Pauses
+* GC Algorithems
+* GC Root
+* Thread Dump
+* Heap Dump
+    JMX
+
 
 
 ### References:
