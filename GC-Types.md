@@ -85,8 +85,26 @@ Not all the collectors perform those operations in the same way.
 
 ![GCTypes](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/GCTypes.png)
 
+#### JVM Arguments
 
+#### How to Pass arguments for JVM
+java -jar -DmyProp="Hello World" myProgram.jar
 
+#### Distinct categories (-X,-XX,-D) of JVM arguments  :
+1. Standard Options (-D but not only):
+    These are the most commonly used options that are supported by all implementations of the JVM.
+    You use -D to specify System properties but most of them don't have any prefix :-verbose, -showversion, and so     for...
+2. Non-Standard Options (prefixed with -X)
+    These options are general purpose options that are specific to the Java HotSpot Virtual Machine.
+    For example : -Xmssize, -Xmxsize
+3. Advanced Runtime Options (prefixed with -XX)
+    These options control the runtime behavior of the Java HotSpot VM.
+4. Advanced JIT Compiler Options (prefixed with -XX)
+    These options control the dynamic just-in-time (JIT) compilation performed by the Java HotSpot VM.
+5. Advanced Serviceability Options (prefixed with -XX)
+    These options provide the ability to gather system information and perform extensive debugging.
+6. Advanced Garbage Collection Options (prefixed with -XX)
+    These options control how garbage collection (GC) is performed by the Java HotSpot VM. 
 
 ### References:
 * https://dzone.com/articles/java-version-upgrades-gc-overview
