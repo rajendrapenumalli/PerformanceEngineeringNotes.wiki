@@ -14,6 +14,10 @@
     }
 ```
 
+#### Java Memory Architecture (Java Memory Model)
+
+
+
 #### Performance goals in regards of Garbage Collection:
   1. Latency
   1. Throughput
@@ -56,7 +60,7 @@ Three main objectives of garbage collection :
 Not all the collectors perform those operations in the same way.
 
 #### Marking Objects
-
+![Java-GC-mark-and-sweep](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Java-GC-mark-and-sweep.png)
 
 #### Memory Compaction (After Sweeping)
 ![fragmented-vs-compacted-heap](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/fragmented-vs-compacted-heap.png)
