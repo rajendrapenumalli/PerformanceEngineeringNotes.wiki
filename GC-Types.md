@@ -1,5 +1,6 @@
 ### Java Object Life Cycle
-![Objectlifecycle](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/objectlifecycle.png)
+
+
 
 ####  Dog Object Life Cycle 
 ```
