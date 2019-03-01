@@ -85,3 +85,4 @@ Not all the collectors perform those operations in the same way.
 
 ### References:
 * https://dzone.com/articles/java-version-upgrades-gc-overview
+* https://www.cubrid.org/blog/how-to-tune-java-garbage-collection
