@@ -50,7 +50,7 @@
   1. Shenandoah
 
 #### JVM Options by GC Type
-
+![Option_In_GC_Types](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Option_In_GC_Types.png)
 
 #### Three main objectives of garbage collection :
   1. **Mark**: Finding objects which are no longer used.
