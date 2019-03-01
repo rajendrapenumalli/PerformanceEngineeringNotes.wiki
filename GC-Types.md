@@ -12,10 +12,15 @@
     Dog dog2 = new Dog();
     dog = null;// Object refereed by dog directly goes to Unreachable state
     }
+
 ```
+#### Simple JVM Memory Model
+
+
 
 #### Java Memory Architecture (Java Memory Model)
 ![JavaMemoryModel](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/JavaMemoryModel.jpg)
+
 
 
 #### Performance goals in regards of Garbage Collection:
