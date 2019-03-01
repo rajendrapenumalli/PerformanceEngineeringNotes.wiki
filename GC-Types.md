@@ -1,7 +1,7 @@
 ### Java Object Life Cycle
 ![Objectlifecycle](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/objectlifecycle.png)
 
-#### 1. Dog Object Creation and 
+####  Dog Object Life Cycle 
 ```
 
     Dog dog = new Dog(); // creation of Object Dog
@@ -28,6 +28,15 @@ Other JVM garbage collectors are:
   1. C4 (Azul Zing JVM)
   1. Shenandoah
   1. Balanced (IBM J9 JVM)
+
+Five widely used garbage collector solutions for OpenJDK:
+  1. G1
+  1. Parallel
+  1. ConcMarkSweep (CMS)
+  1. Serial
+  1. Shenandoah
+
+
 
 
 Three main objectives of garbage collection :
