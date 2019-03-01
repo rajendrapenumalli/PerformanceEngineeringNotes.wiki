@@ -110,7 +110,7 @@ java -jar -DmyProp="Hello World" myProgram.jar
 6. Advanced Garbage Collection Options (prefixed with -XX)
     These options control how garbage collection (GC) is performed by the Java HotSpot VM. 
 
-#### Analyzing GC Tuning ResultsBy Looking At GC Log (Prioritised List)
+#### Analyzing GC Tuning Results By Looking At GC Log (Prioritised List)
 * Full GC execution time
 * Minor GC execution time
 * Full GC execution interval
