@@ -55,7 +55,7 @@ Three main objectives of garbage collection :
 
 Not all the collectors perform those operations in the same way.
 
-
+#### Memory Compaction
 
 
 ### Comparision of Collectors
