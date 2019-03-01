@@ -1,6 +1,6 @@
 ### Java Object Life Cycle
 
-
+![Java-Memory-Model](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Java-Memory-Model.png)
 
 ####  Dog Object Life Cycle 
 ```
