@@ -55,7 +55,12 @@ Three main objectives of garbage collection :
 
 Not all the collectors perform those operations in the same way.
 
-#### Memory Compaction
+#### Marking Objects
+
+
+#### Memory Compaction (After Sweeping)
+![fragmented-vs-compacted-heap](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/fragmented-vs-compacted-heap.png)
+
 
 
 ### Comparision of Collectors
