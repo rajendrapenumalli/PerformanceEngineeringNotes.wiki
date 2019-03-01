@@ -145,6 +145,16 @@ java -jar -DmyProp="Hello World" myProgram.jar
 1. lang.OutOfMemoryError: unable to create new native thread
 1. lang.OutOfMemoryError: Requested array size exceeds VM limit
 
+#### Java Performance Problems
+1. DB Pool Configuration
+1. Memeory
+1. GC Algorithems
+1. Concurrency
+
+#### Concurrency Means?
+* Concurrency occurs when several computations are executed at the same time.
+* Java uses synchronization and locks to manage multi threading.
+* But synchronization can cause thread deadlocks, gridlocks and thread pool size issues.
 
 
 ### References:
