@@ -1,7 +1,17 @@
+Java Object Life Cycle
+
+
+
 HotSpot JVM includes three types of garbage collectors:
   1. Serial Collector
   1. Parallel Collector
   1. The Mostly Concurrent Collectors
+
+Other JVM garbage collectors are:
+  1. C4 (Azul Zing JVM)
+  1. Shenandoah
+  1. Balanced (IBM J9 JVM)
+
 
 Three main objectives of garbage collection :
   1. **Mark**: Finding objects which are no longer used.
@@ -10,10 +20,16 @@ Three main objectives of garbage collection :
 
 Not all the collectors perform those operations in the same way.
 
+### Comparision of Collectors
+
+![Comparision_of_collectors](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Comparision_of_collectors.png)
+
+
 Three types of GC's:
   1. Minor GC
   1. Major GC
   1. Full GC
+
 
 
 
