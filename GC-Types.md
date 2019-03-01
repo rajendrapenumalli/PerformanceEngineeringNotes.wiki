@@ -85,6 +85,10 @@ Not all the collectors perform those operations in the same way.
 
 ![GCTypes](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/GCTypes.png)
 
+
+#### GenerationalGC
+![GenerationalGC](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/GenerationalGC.gif)
+
 #### JVM Arguments
 
 #### How to Pass arguments for JVM
