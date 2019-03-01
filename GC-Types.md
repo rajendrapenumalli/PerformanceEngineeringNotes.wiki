@@ -15,6 +15,13 @@
     }
 
 ```
+#### Java Runtime Memory
+Java Runtime Memory split into two parts:
+ * Stack (holds data like method local variables,callstack,and Thread-related metadata. smaller size ~1MB).
+ * Heap
+
+
+
 #### Simple JVM Memory Model
 
 
