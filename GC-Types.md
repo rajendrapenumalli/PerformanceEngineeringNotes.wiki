@@ -15,7 +15,7 @@
 ```
 
 #### Java Memory Architecture (Java Memory Model)
-
+![JavaMemoryModel](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/JavaMemoryModel.jpg)
 
 
 #### Performance goals in regards of Garbage Collection:
@@ -32,17 +32,17 @@
 
 
 
-HotSpot JVM includes three types of garbage collectors:
+#### HotSpot JVM includes three types of garbage collectors:
   1. Serial Collector
   1. Parallel Collector
   1. The Mostly Concurrent Collectors
 
-Other JVM garbage collectors are:
+#### Other JVM garbage collectors are:
   1. C4 (Azul Zing JVM)
   1. Shenandoah
   1. Balanced (IBM J9 JVM)
 
-Five widely used garbage collector solutions for OpenJDK:
+#### #### Five widely used garbage collector solutions for OpenJDK:
   1. G1
   1. Parallel
   1. ConcMarkSweep (CMS)
@@ -52,7 +52,7 @@ Five widely used garbage collector solutions for OpenJDK:
 
 
 
-Three main objectives of garbage collection :
+#### Three main objectives of garbage collection :
   1. **Mark**: Finding objects which are no longer used.
   1. **Sweep**: Freeing up the memory after those objects.
   1. **Compact**: Compacting the heap
@@ -72,7 +72,7 @@ Not all the collectors perform those operations in the same way.
 ![Comparision_of_collectors](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/Comparision_of_collectors.png)
 
 
-Three types of GC's:
+#### Three types of GC's:
   1. Minor GC
   1. Major GC
   1. Full GC
