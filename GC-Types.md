@@ -77,8 +77,7 @@ Not all the collectors perform those operations in the same way.
   1. Major GC
   1. Full GC
 
-
-
+![GCTypes](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/GCTypes.png)
 
 
 
