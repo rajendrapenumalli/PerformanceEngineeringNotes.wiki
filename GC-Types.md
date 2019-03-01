@@ -42,14 +42,14 @@
   1. Shenandoah
   1. Balanced (IBM J9 JVM)
 
-#### #### Five widely used garbage collector solutions for OpenJDK:
+#### Five widely used garbage collector solutions for OpenJDK:
   1. G1
   1. Parallel
   1. ConcMarkSweep (CMS)
   1. Serial
   1. Shenandoah
 
-
+#### JVM Options by GC Type
 
 
 #### Three main objectives of garbage collection :
