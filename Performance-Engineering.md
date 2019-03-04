@@ -1,0 +1,5 @@
+### References
+* https://dzone.com/articles/performance-engineering-the-what-why-and-hows-expl?fromrel=true
+* https://dzone.com/articles/making-your-performance-engineering-more-efficient
+* https://dzone.com/articles/how-to-make-your-performance-engineering-more-effi
+* https://dzone.com/articles/making-your-performance-engineering-more-efficient-1
