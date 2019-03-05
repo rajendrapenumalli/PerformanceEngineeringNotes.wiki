@@ -1,4 +1,7 @@
-### Java Performance Problems
+### Common Java Performance Problems
+![TopTen_Common_Java_Performance_problems](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/TopTen_Common_Java_Performance_problems.png)
+
+
 * DB Pool Configuration
 * Memeory
 * GC Algorithems
