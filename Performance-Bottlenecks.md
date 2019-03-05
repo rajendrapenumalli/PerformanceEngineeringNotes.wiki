@@ -6,7 +6,7 @@
 * Look at DB/JDBC
 * Look at server
 * look at Heap Size
-* look at GC Algorithm
+* look at GC Algorithem
 
 
 ### Tomcat Performance Monitoring
