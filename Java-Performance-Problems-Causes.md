@@ -16,6 +16,9 @@
 #### 2.1 .Improper Data Caching
 * Sub-optimal memory configuration for caching will lead to more GC pauses and subsequently affect application processing.
 
+
+![application_Cache.png](https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/blob/master/application%20Cache.png)
+
 ### References
 * https://www.eginnovations.com/blog/top-10-java-performance-problems/
 
