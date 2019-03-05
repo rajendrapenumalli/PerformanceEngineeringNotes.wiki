@@ -1,10 +1,13 @@
 * Find the Slowest Part Of Your Stack
 * Avoid Creating and Destroying too Many Threads
-* Heap Size Tuning
 * Choosing the Right Garbage Collector (minimize STW garbage collection cycles)
-* JDBC Performance
-  *. Test
 * Architecture Performance
-   *
+* Look at Server OS
+* Look at DB/JDBC
+* Look at server
+* look at Heap Size
+* look at GC Algorithm
+
+
 ### Tomcat Performance Monitoring
 * https://stackify.com/tomcat-performance-monitoring/
