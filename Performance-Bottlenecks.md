@@ -5,8 +5,12 @@
   * Look at DB/JDBC
   * Look at server
   * look at Heap Size
-  * look at GC Algorithem
+  * look at GC Algorithm
   * look at application code
+  * look at logging level
+  * look at parsing libraries
+  * look at the regex patterns used
+  * look at collections sorting/filtering algorithms used and their time and space complexity
 
 
 ### Tomcat Performance Monitoring
