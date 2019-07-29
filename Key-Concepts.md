@@ -9,6 +9,9 @@
   * Disk
 * API Performance
 * DB Performance
+  * Oracle
+  * MySQL
+  * Cassandra/NO SQL
 * JVM Run Time Memory
 * Thread Pools
 * Monitoring
