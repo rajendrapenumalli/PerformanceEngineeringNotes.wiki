@@ -31,6 +31,14 @@
 * Caching
 * Concurrencyrchitecture
 * Application Architecture
+* Connection Pool
+* Connection Leak
+* ThreadPool
+* DeadLock
+* Thread Contention
+* String Operations
+
+
 
 
 
