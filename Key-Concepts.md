@@ -29,7 +29,7 @@
 * Performance Test Tools
   * Jmeter
 * Caching
-* Concurrencyrchitecture
+* Concurrency
 * Application Architecture
 * Connection Pool
 * Connection Leak
