@@ -2,6 +2,8 @@
 * OS Performance
 * Performance Tuning
 * GC Tuning
+  * GC Logging
+  * GC Log Analysis
 * Memory : RAM
   * Memory Leak
   * Saturation
