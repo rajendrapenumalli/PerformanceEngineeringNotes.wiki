@@ -15,6 +15,9 @@
 * JVM Run Time Memory
 * Thread Pools
 * Monitoring
+* Environment:
+  * OnPremise
+  * Cloud
 
 
 
