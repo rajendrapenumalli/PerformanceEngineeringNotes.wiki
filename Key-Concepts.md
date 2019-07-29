@@ -37,6 +37,9 @@
 * DeadLock
 * Thread Contention
 * String Operations
+* Synchronisation
+
+* Temparature
 
 
 
