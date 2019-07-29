@@ -1,0 +1,15 @@
+### Key Concepts
+* Performance Tuning
+* GC Tuning
+* Memory Saving
+* Hardware
+  * CPU
+  * RAM
+  * Disk
+* API Performance
+* DB Performance
+* JVM Run Time Memory
+* Thread Pools
+* 
+
+
