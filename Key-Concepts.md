@@ -40,8 +40,22 @@
 * Thread Contention
 * String Operations
 * Synchronisation
+* CPU/Server Room Temparature
+* STW -Stop the World
+* Latency
+* Throughput
+* Thread
+* Stack
+* Heap
+* GC Log
+* GC Pauses
+* GC Algorithems
+* GC Root
+* Thread Dump
+* Heap Dump
+* JMX
 
-* Temparature
+
 
 
 
