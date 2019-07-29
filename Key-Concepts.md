@@ -15,6 +15,8 @@
   * Oracle
   * MySQL
   * Cassandra/NO SQL
+  * Data Access layer
+  * Data Base Performance 
 * JVM Run Time Memory
 * Thread Pools
 * Monitoring
