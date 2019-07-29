@@ -28,5 +28,7 @@
   * Cloud
 * Performance Test Tools
   * Jmeter
+* Caching
+* Concurrencyrchitecture
 
 
