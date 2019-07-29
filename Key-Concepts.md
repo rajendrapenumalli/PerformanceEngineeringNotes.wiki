@@ -9,10 +9,12 @@
   * Saturation
   * Upgrading to next Generation
   * Memory Exceptions
-* Hardware
+* Resources
   * CPU
   * RAM
   * Disk
+  * N/W Band Width
+    * compactions
 * API Performance
 * DB Performance
   * Oracle
