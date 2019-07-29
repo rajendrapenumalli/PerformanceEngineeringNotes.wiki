@@ -6,6 +6,7 @@
   * Memory Leak
   * Saturation
   * Upgrading to next Generation
+  * Memory Exceptions
 * Hardware
   * CPU
   * RAM
