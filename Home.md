@@ -34,7 +34,8 @@
      * Common Issues and Causes
 
 #### Java
-    * Coding Practices
+    * Java Memory Efficient Coding Practices
+    * Coding Practices to avoid
       * Dead lock
       * Memory Leak
       * Connection Leak
