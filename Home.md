@@ -34,6 +34,8 @@
      * Common Issues and Causes
 
 #### Java
+    * Java head dump
+    * Java thread dump
     * Java Memory Efficient Coding Practices
     * Coding Practices to avoid
       * Dead lock
