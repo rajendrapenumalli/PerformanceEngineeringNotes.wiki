@@ -5,17 +5,17 @@
   * Look at Server OS
   * Look at DB/JDBC
   * Look at server
-  * look at Heap Size
-  * look at GC Algorithm
-  * look at application code
+  * Look at Heap Size
+  * Look at GC Algorithm
+  * Look at application code
     * Connection Leaks (between application and DB )
     * Memory Leaks Leaks
     * synchronization blocks
-    * look at the regex patterns used
-    * look at collections sorting/filtering algorithms used and their time and space complexity
-    * look at parsing libraries
-    * look at logging level
-    * algorithmic efficiency
+    * Look at the regex patterns used
+    * Look at collections sorting/filtering algorithms used and their time and space complexity
+    * Look at parsing libraries
+    * Look at logging level
+    * Algorithmic efficiency
 
 
 
