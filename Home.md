@@ -45,6 +45,13 @@
     * GC algorithms
     * Hardware
 ### Server Monitoring Base Lines vs Trend Lines
+Defining thresholds or Baselines:
+### Sample
+* CPU percentage should never go over 60%.
+* GC pause never higher than 0.7 sec,
+* Memory usage is always under 70%
+* Avg. Response time is always under 2 sec
+* Active connections less than 300
 
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
