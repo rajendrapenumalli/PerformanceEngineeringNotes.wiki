@@ -59,6 +59,7 @@ Defining thresholds or Baselines:
 
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
+* https://dzone.com/articles/gc-explained-parallel-collector?fromrel=true
 * https://dzone.com/articles/17-essential-skills-for-growing-performance-engine
 * https://dzone.com/articles/performance-engineering-2?fromrel=true
 * https://dzone.com/articles/eclipse-mat-shallow-heap-retained-heap
