@@ -14,7 +14,6 @@
        * UI later
        * Application layer
        * DB Layer 
-     * Procedure
      * Tools
      * Real Use Cases
      * Common Issues and Causes
