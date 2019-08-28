@@ -52,6 +52,10 @@ Defining thresholds or Baselines:
 * Memory usage is always under 70%
 * Avg. Response time is always under 2 sec
 * Active connections less than 300
+### APM Tools
+* yourkit
+* Newrelic
+
 
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
