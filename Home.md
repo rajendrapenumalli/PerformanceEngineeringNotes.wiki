@@ -19,6 +19,10 @@
      * Common Issues and Causes
 
 #### Performance Tuning
+     * Code Tuning/Refactoring
+     * Memory Tuning
+     * CPU Tuning
+     * IO Tuning
      * Procedure
        * UI later
        * Application layer
@@ -26,3 +30,4 @@
      * Tools
      * Real Use Cases
      * Common Issues and Causes
+
