@@ -44,6 +44,7 @@
       * Connection Leak
     * GC algorithms
     * Hardware
+### Server Monitoring Base Lines vs Trend Lines
 
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
