@@ -53,7 +53,7 @@ Defining thresholds or Baselines:
 * Avg. Response time is always under 2 sec
 * Active connections less than 300
 ### APM Tools
-* yourkit
+* Appdynamics
 * Newrelic
 
 
