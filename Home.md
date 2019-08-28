@@ -15,6 +15,8 @@
        * Application layer
        * DB Layer 
      * Tools
+       * Profilers
+       * Analyzers
      * Real Use Cases
      * Common Issues and Causes
 
