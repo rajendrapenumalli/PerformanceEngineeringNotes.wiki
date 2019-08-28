@@ -33,3 +33,11 @@
      * Real Use Cases
      * Common Issues and Causes
 
+#### Java
+    * Coding Practices
+      * Dead lock
+      * Memory Leak
+      * Connection Leak
+    * GC algorithms
+    * Hardware
+
