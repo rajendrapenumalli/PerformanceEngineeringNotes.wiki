@@ -34,6 +34,7 @@
      * Common Issues and Causes
 
 #### Java
+
     * Java head dump
     * Java thread dump
     * Java Memory Efficient Coding Practices
@@ -43,4 +44,7 @@
       * Connection Leak
     * GC algorithms
     * Hardware
+
+### References:
+* Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
 
