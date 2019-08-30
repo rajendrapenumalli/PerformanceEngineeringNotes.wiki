@@ -13,5 +13,6 @@ Java Runtime Memory split into two parts:
      * 	threading related issues
 * stack
      * 	stack related issues
-* heap
+* heap (memory allocation)
      *   heap related issues
+* non heap (from native memory allocation)
