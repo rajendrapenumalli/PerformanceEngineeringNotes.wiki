@@ -1,6 +1,8 @@
-### Performance Engineering=Performance Testing (Parallely We need to Monitor Server Performance) + Performance Analysis+Performance Tuning
+### Performance Engineering=Performance Testing (We need to Monitor Server Performance) + Performance Analysis+Performance Tuning
 
 #### Performance Testing 
+_**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
+
      * Procedure
        * UI later
        * Application layer
