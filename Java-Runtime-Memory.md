@@ -5,6 +5,7 @@ Java Runtime Memory split into two parts:
 
 ***
 * classloading
+     * 	classloading related issues
 * memory
 * object reference
 * object
