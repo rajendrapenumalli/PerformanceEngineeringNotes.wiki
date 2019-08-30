@@ -14,6 +14,8 @@
 1. **jps**
    * CLI tool
    * Ships with jvm , can list running JVM's 
+1. Alternative 
+   * **ps -ef | grep 'java'**
 1. **JvisualVM**
    * GUI and CLI tool
 1. **Object Histograms**
@@ -24,4 +26,6 @@
    * Low granularity
    * it wont Relation between the objects
    * Tool : **jmap**
+   * Command To Capture Object Histogram
+       * jmap -histo <pid of JVM>
 
