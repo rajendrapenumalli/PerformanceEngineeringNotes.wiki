@@ -16,4 +16,12 @@
    * Ships with jvm , can list running JVM's 
 1. **JvisualVM**
    * GUI and CLI tool
-   
+1. **Object Histograms**
+   * List of how mach memory is used by different types of objects
+   * Essentially it is Heap memory distribution among objects
+   * It is just a snapshot
+   * collecting is very fast ,even on production 
+   * Low granularity
+   * it wont Relation between the objects
+   * Tool : **jmap**
+
