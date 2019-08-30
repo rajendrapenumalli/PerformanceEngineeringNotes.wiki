@@ -8,3 +8,5 @@
 * Performance Testing Requirements
 * SLA
 * Bench-marking /per instance or platform
+* Load Modelling
+* Application Monitoring
