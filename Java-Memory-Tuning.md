@@ -19,7 +19,8 @@
    * **ps -ef | grep 'java'**
 1. **JvisualVM**
    * GUI and CLI tool
-1. **Object Histograms**
+
+###  **Object Histograms**
    * List of how mach memory is used by different types of objects
    * Essentially it is Heap memory distribution among objects
    * It is just a snapshot
@@ -29,8 +30,12 @@
    * Tool : **jmap**
    * Command To Capture Object Histogram
        ```
+       $ jmap -histo <pid>
+       ```
+       * **where pid**: is the Java Process Id, whose histogram should be captured 
+   * Command To Capture Heapdump
+       ```
        $ jmap -dump:live,file=<file-path> <pid>
        ```
        * **where pid**: is the Java Process Id, whose heap dump should be captured 
        * **file-path**: is the file path where heap dump will be written in to.
-
