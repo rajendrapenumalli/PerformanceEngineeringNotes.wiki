@@ -65,7 +65,7 @@ jhat -J-Xmx -port
 ```
 * **Note**: It’s important that you pass appropriate -Xmx, otherwise jhat will result in OutOfMemoryError. 
 * If heap dump size is very large, then need to pass larger -Xmx argument size.
-   * JVM Statistics With **jstat**
+### JVM Statistics With **jstat**
 
 
 ### References:
