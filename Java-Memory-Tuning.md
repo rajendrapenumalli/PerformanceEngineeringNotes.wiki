@@ -53,8 +53,18 @@ Sample Usage:
    * Java Heap Analysis Tool : **jhat**
      * jhat command parses a Java heap dump file and starts a web server. 
      * jhat enables you to browse heap dumps using your favorite web browser
-
-
+       * Starting jhat Tool
+```
+jhat -J-Xmx -port  
+       where
+       memory-size: JVM argument. memory size with which JVM needs to be launched
+       port-number: Port in which jhat web application can be accessed 
+       file-path:   Location of Heap dump file
+       Sample:
+            jhat -J-Xmx2g -port 7001 /opt/workspace/tier1app/artifacts/LeakingMap/heapDump-2.bin
+```
+* **Note**: It’s important that you pass appropriate -Xmx, otherwise jhat will result in OutOfMemoryError. 
+* If heap dump size is very large, then need to pass larger -Xmx argument size.
 
 
 ### References:
