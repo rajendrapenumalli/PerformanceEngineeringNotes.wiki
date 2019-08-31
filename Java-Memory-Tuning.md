@@ -28,5 +28,9 @@
    * it wont Relation between the objects
    * Tool : **jmap**
    * Command To Capture Object Histogram
-       * jmap -histo <pid of JVM>
+       ```
+       $ jmap -dump:live,file=<file-path> <pid>
+       ```
+       * **where pid**: is the Java Process Id, whose heap dump should be captured 
+       * **file-path**: is the file path where heap dump will be written in to.
 
