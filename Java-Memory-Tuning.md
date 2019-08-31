@@ -66,7 +66,7 @@ jhat -J-Xmx -port
 * **Note**: It’s important that you pass appropriate -Xmx, otherwise jhat will result in OutOfMemoryError. 
 * If heap dump size is very large, then need to pass larger -Xmx argument size.
 ### JVM Statistics With **jstat**
-
+* jstat is used "to monitor Java Virtual Machine (JVM) statistics
 
 ### References:
 * https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/
