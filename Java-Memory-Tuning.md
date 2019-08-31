@@ -33,9 +33,12 @@
        $ jmap -histo <pid>
        ```
        * **where pid**: is the Java Process Id, whose histogram should be captured 
-   * Command To Capture Heapdump
+   * **Command To Capture Heapdump on demand**
        ```
        $ jmap -dump:live,file=<file-path> <pid>
        ```
        * **where pid**: is the Java Process Id, whose heap dump should be captured 
        * **file-path**: is the file path where heap dump will be written in to.
+       * **Note**: It’s quite important that you pass the “live” option in the command line. If this option is passed then only the live objects in the heap are dumped. If your application is running with a large memory size then typically it would take a long time to capture the heap dump and even longer time for the tools to parse them.
+“Live” objects are the one that has active memory references. For analyzing memory leaks just live objects are good enough.
+   * **Capturing HeapDumpOnOutOfMemoryError**
