@@ -49,3 +49,6 @@
 Sample Usage:
 -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/logs/heapdump
 ```
+
+### References:
+* https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/
