@@ -52,6 +52,7 @@ Sample Usage:
 ###  **Analyzing Heap Dump**
    * Java Heap Analysis Tool : **jhat**
      * jhat command parses a Java heap dump file and starts a web server. 
+     * jhat enables you to browse heap dumps using your favorite web browser
 
 
 
