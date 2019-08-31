@@ -49,6 +49,12 @@
 Sample Usage:
 -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/logs/heapdump
 ```
+###  **Analyzing Heap Dump**
+   * Java Heap Analysis Tool : **jhat**
+     * jhat command parses a Java heap dump file and starts a web server. 
+
+
+
 
 ### References:
 * https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/
