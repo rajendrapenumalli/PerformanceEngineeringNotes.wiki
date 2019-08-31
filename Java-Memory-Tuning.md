@@ -73,3 +73,4 @@ jhat -J-Xmx -port
 * https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/
 * https://blog.gceasy.io/2015/08/28/jhat-heap-dump-analysis/
 * http://blog.weetech.co/2015/04/learning-java-jstat.html
+* http://www.herongyang.com/Java-Tools/jstat-gcutil-Garbage-Collection-Statistics.html
