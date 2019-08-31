@@ -23,9 +23,9 @@
    * List of how mach memory is used by different types of objects
    * Essentially it is Heap memory distribution among objects
    * It is just a snapshot
-   * collecting is very fast ,even on production 
+   * Collecting is very fast ,even on production 
    * Low granularity
-   * it wont Relation between the objects
+   * It wont Relation between the objects
    * Tool : **jmap**
    * Command To Capture Object Histogram
        ```
