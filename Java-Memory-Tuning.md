@@ -42,4 +42,10 @@
        * **Note**: It’s quite important that you pass the “live” option in the command line. If this option is passed then only the live objects in the heap are dumped. If your application is running with a large memory size then typically it would take a long time to capture the heap dump and even longer time for the tools to parse them.
 “Live” objects are the one that has active memory references. For analyzing memory leaks just live objects are good enough.
    * **Capturing HeapDumpOnOutOfMemoryError**
-      * Capture Heap Dump when JVM experienced OutOfMemoryError by passing ‘-XX:+HeapDumpOnOutOfMemoryError’ system property. This property is quite an effective property that I would recommend all JVMs to have this property configured. Due to heat of the moment, sometimes Operations team might forget to capture heap dump. It’s extremely hard to diagnose any memory problems without heap dumps. This Property can be the savior of the day in such circumstances.
+      * Capture Heap Dump when JVM experienced OutOfMemoryError by passing ‘_**-XX:+HeapDumpOnOutOfMemoryError**_’ system property. 
+      * This property is quite an effective property that I would recommend all JVMs to have this property configured. Due to heat of the moment, sometimes Operations team might forget to capture heap dump. 
+      * It’s extremely hard to diagnose any memory problems without heap dumps. This Property can be the savior of the day in such circumstances.
+```
+Sample Usage:
+-XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/logs/heapdump
+```
