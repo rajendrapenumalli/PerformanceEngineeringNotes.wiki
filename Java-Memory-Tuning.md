@@ -12,8 +12,9 @@
 3. Memory Profiling
 ### 1. Inspecting JVM
 1. **jps**
+   * List all the Java processes
    * CLI tool
-   * Ships with jvm , can list running JVM's 
+   * Ships with jvm
 1. Alternative 
    * **ps -ef | grep 'java'**
 1. **JvisualVM**
