@@ -56,6 +56,20 @@ Sample Usage:
      * jhat enables you to browse heap dumps using your favorite web browser
        * Starting jhat Tool
 ```
+
+* Objects are usually listed very often:
+  *  char[]
+  *  java.lang.Object[]
+  *  java.lang.Class
+  *  java.lang.String
+  *  byte[]
+  *  java.util.HashMap
+  *  java.util.HashMap$Entry
+  *  short[]
+  *  int[]
+  *  java.util.ArrayList
+  *  java.lang.Integer
+
 jhat -J-Xmx -port  
        where
        memory-size: JVM argument. memory size with which JVM needs to be launched
