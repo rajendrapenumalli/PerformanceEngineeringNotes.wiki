@@ -36,6 +36,7 @@
    * **Command To Capture Heapdump on demand**
        ```
        $ jmap -dump:live,file=<file-path> <pid>
+       $jmap -dump:live,format=b,file=<file-path> <pid>
        ```
        * **where pid**: is the Java Process Id, whose heap dump should be captured 
        * **file-path**: is the file path where heap dump will be written in to.
