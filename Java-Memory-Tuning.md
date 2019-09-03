@@ -85,6 +85,7 @@ jhat -J-Xmx -port
 * Monitoring Java garbage collection with jstat
 
 ### References:
+* https://blog.codecentric.de/en/2011/08/create-and-understand-java-heapdumps-act-4/
 * https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/
 * https://blog.gceasy.io/2015/08/28/jhat-heap-dump-analysis/
 * http://blog.weetech.co/2015/04/learning-java-jstat.html
