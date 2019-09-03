@@ -37,7 +37,7 @@ _**Performance testing measures the quality attributes of the system, such as sc
 
 #### Java
 
-    * Java head dump
+    * Java heap dump
     * Java thread dump
     * Java Memory Efficient Coding Practices
     * Coding Practices to avoid
