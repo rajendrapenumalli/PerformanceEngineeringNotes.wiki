@@ -7,3 +7,7 @@
 * AWR is not used for real-time performance monitoring like the v$ tables. 
 * It is used for historical analysis of performance. 
 * AWR complements but doesn't replace real-time monitoring.
+
+References:
+* http://nonfunctionaltestingtools.blogspot.com/2015/04/steps-to-analyze-awr-report-in-oracle.html
+
