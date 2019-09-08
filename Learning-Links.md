@@ -2,3 +2,5 @@
 * https://app.pluralsight.com/player?course=java-understanding-solving-memory-problems
 * https://app.pluralsight.com/library/courses/java-performance-tuning/table-of-contents
 * https://app.pluralsight.com/library/courses/oracle-performance-tuning-developers/table-of-contents
+* CDN: https://app.pluralsight.com/player?course=web-performance&author=robert-boedigheimer&name=infrastructure-performance&clip=5&mode=live
+* https://app.pluralsight.com/library/courses/web-performance
