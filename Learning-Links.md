@@ -11,3 +11,6 @@
 #### Docker networking
 * https://app.pluralsight.com/library/courses/docker-swarm-native-docker-clustering/table-of-contents 
 * https://app.pluralsight.com/library/courses/docker-networking/table-of-contents
+
+#### Docker
+* https://app.pluralsight.com/library/courses/docker-deep-dive-update/table-of-contents
