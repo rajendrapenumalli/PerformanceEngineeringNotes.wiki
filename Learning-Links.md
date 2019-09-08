@@ -4,3 +4,4 @@
 * https://app.pluralsight.com/library/courses/oracle-performance-tuning-developers/table-of-contents
 * CDN: https://app.pluralsight.com/player?course=web-performance&author=robert-boedigheimer&name=infrastructure-performance&clip=5&mode=live
 * https://app.pluralsight.com/library/courses/web-performance
+* https://app.pluralsight.com/library/courses/linux-performance-monitoring-tuning/table-of-contents
