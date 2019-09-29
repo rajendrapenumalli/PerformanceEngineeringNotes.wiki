@@ -10,6 +10,14 @@
 * how you can dump threads from a running application (tools/commands available for this)
 * how you can analyze them and determine the bottleneck or blocking threads.(tools/commands available for this)
 
+### Issues related to Threads
+* Thread Synchronization
+* 
+
+
+
+
 
 ### References:
 * https://dzone.com/articles/how-analyze-java-thread-dumps
+* https://dzone.com/articles/how-to-read-a-thread-dump?fromrel=true
