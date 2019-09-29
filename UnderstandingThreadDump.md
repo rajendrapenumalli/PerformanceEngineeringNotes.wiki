@@ -21,3 +21,4 @@
 ### References:
 * https://dzone.com/articles/how-analyze-java-thread-dumps
 * https://dzone.com/articles/how-to-read-a-thread-dump?fromrel=true
+* https://dzone.com/articles/java-what-limit-number-threads?fromrel=true
