@@ -11,6 +11,13 @@ _**Performance testing measures the quality attributes of the system, such as sc
      * Real Use Cases
      * Common Issues and Causes
 
+##### Performance Testing Types
+     * Capacity Test
+     * Load Test
+     * Stress Test
+     * Fail-Over Test
+     * Endurance Test
+
 #### Performance Analysis
      * Procedure
        * UI later
