@@ -18,6 +18,40 @@ _**Performance testing measures the quality attributes of the system, such as sc
      * Fail-Over Test
      * Endurance Test
 
+##### Performance Testing Procedure
+* Targets and Requirements:
+  * Talk to stake holders (Product owners)
+  * Read non functional requirements SLA's
+  * Decide/Set SLA'S  
+* Test Environment
+  * Separate Test Execution environment which is free from noise
+  * Must be an exact replica of Production
+* Test Strategy
+  * Analyze typical application usage patterns (logs will help in this)
+  * Plan Test for each usage pattern with identical work loads
+  * Brainstorm,discuss finalize load model for each type of test
+  * Plan to perform different geographic regiosn if possible and required (based on client base)
+* Scripting
+  * Record and Create scripts
+  * Must add think times
+  * Add Assertions
+  * Add Co-relation for dynamic data 
+* Test Data
+  * Use production or alike data
+  * Use appropriate date and time functions
+* Work Flow Modelling
+  * Design workflow for each scenario 
+* Environment Check
+  * First Manually Check and verify Application
+* Execution and Monitoring and Collecting metrics
+  * Execute the load test
+  * Monitor db and web servers for CPU,RAM and Bandwidth
+  * Check results against Key performance inicators
+* Results Analysis
+  * Log if any other information need 
+* Reporting Results
+
+
 #### Performance Analysis
      * Procedure
        * UI later
