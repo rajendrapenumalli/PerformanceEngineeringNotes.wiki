@@ -4,8 +4,8 @@
 _**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
 
      * Procedure
-       * UI later
-       * Application layer
+       * UI Later
+       * Application Layer
        * DB Layer 
      * Tools
      * Real Use Cases
