@@ -11,6 +11,10 @@
      * Completely Micro-services architecture
      * Hybrid(Monolithic architecture+ Microscopes) 
 
+#### SDLC Models -Impact on PT or PE
+     * Waterfall
+     * Agile (Quite Challenging due to Rapid Application and Dev-ops Adoptation)
+
 #### Performance Testing 
 _**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
 
@@ -122,3 +126,4 @@ Defining thresholds or Baselines:
 * https://dzone.com/articles/making-your-performance-engineering-more-efficient
 * https://dzone.com/articles/how-to-make-your-performance-engineering-more-effi
 * https://dzone.com/articles/making-your-performance-engineering-more-efficient-1
+* https://www.linkedin.com/pulse/performance-roles-client-facing-projects-samson-jaykumar
