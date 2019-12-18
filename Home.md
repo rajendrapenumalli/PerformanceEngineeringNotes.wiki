@@ -5,6 +5,12 @@
      * Performance Engineer
      * Performance Architect
 
+#### Application Architectures;
+     * Traditional Application with 3 tier architecture
+     * Single monolithic architecture
+     * Completely Micro-services architecture
+     * Hybrid(Monolithic architecture+ Microscopes) 
+
 #### Performance Testing 
 _**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
 
