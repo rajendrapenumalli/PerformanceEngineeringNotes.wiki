@@ -1,5 +1,10 @@
 ### Performance Engineering=Performance Testing (We need to Monitor Server Performance) + Performance Analysis+Performance Tuning
 
+#### Performance Roles
+     * Performance Tester
+     * Performance Engineer
+     * Performance Architect
+
 #### Performance Testing 
 _**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
 
