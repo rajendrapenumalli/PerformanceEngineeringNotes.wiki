@@ -9,14 +9,14 @@
      * Traditional Application with 3 tier architecture
      * Single monolithic architecture
      * Completely Micro-services architecture
-     * Hybrid(Monolithic architecture+ Microscopes) 
+     * Hybrid(Monolithic architecture+ Micro-services) 
 
 #### SDLC Models -Impact on PT or PE
      * Waterfall
-     * Agile (Quite Challenging due to Rapid Application and Dev-ops Adoptation)
+     * Agile (Quite Challenging due to Rapid Application and Dev-ops Adaptation)
 
 #### Performance Testing 
-_**Performance testing measures the quality attributes of the system, such as scalability, reliability and resource usage.**_
+_**Performance testing measures the quality attributes of the system, such as salability, reliability and resource usage.**_
 
      * Procedure
        * UI Later
@@ -45,7 +45,7 @@ _**Performance testing measures the quality attributes of the system, such as sc
   * Analyze typical application usage patterns (logs will help in this)
   * Plan Test for each usage pattern with identical work loads
   * Brainstorm,discuss finalize load model for each type of test
-  * Plan to perform different geographic regiosn if possible and required (based on client base)
+  * Plan to perform different geographic regions if possible and required (based on client base)
 * Scripting
   * Record and Create scripts
   * Must add think times
@@ -61,7 +61,7 @@ _**Performance testing measures the quality attributes of the system, such as sc
 * Execution and Monitoring and Collecting metrics
   * Execute the load test
   * Monitor db and web servers for CPU,RAM and Bandwidth
-  * Check results against Key performance inicators
+  * Check results against Key performance indicators
 * Results Analysis
   * Log if any other information need 
 * Reporting Results
@@ -111,8 +111,8 @@ Defining thresholds or Baselines:
 * Avg. Response time is always under 2 sec
 * Active connections less than 300
 ### APM Tools
-* Appdynamics
-* Newrelic
+* App-dynamics
+* New relic
 
 
 ### References:
