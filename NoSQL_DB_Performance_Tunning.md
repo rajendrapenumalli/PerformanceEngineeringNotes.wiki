@@ -25,3 +25,5 @@ Areas to look :
 
 ### References
 * https://dzone.com/articles/how-to-optimize-cassandra-performance-1
+* https://medium.com/@abhishekbhardwaj510/redis-best-practices-and-performance-tuning-c48611388bbc
+
