@@ -1,0 +1,23 @@
+### NoSQL_DBs (Not Only SQL database)
+* LIST OF NOSQL DMS
+  * Wide Column Store / Column Families
+    * Cassandra 
+    * Haddop/Hbase
+  * Document Store
+    * MongoDB
+    * Elastic
+    * CouchDB 
+  * Key Value / Tuple Store
+    * Redis
+  * Graph Database Management Systems
+    * Neo4J
+  * Multimodel Database Management Systems
+  * Grid & Cloud Database Management Solutions
+  * XML Database Management Systems 
+ 
+#### NoSQL_DB_Performance_Tunning
+Areas to look :
+  * Performance of locking in transactions
+  * Memory usage
+  * Connection handling
+  * Issues with replica sets
