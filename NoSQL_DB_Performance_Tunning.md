@@ -22,3 +22,6 @@ Areas to look :
   * Memory usage
   * Connection handling
   * Issues with replica sets
+
+### References
+* https://dzone.com/articles/how-to-optimize-cassandra-performance-1
