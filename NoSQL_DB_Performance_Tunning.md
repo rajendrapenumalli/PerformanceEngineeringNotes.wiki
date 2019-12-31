@@ -13,7 +13,8 @@
     * Neo4J
   * Multimodel Database Management Systems
   * Grid & Cloud Database Management Solutions
-  * XML Database Management Systems 
+  * XML Database Management Systems
+  * Graph Database Management Systems 
  
 #### NoSQL_DB_Performance_Tunning
 Areas to look :
