@@ -13,7 +13,7 @@
   * Result sharing 
   * Report generation
 * Performance Engineering is a post Performance testing activity; that includes:
-  * Results analyia with the aim to find the performance bottlenecks 
+  * Results analysis with the aim to find the performance bottlenecks 
   * Solution is provided to resolve the identified issues.
 
 #### Application Architectures;
