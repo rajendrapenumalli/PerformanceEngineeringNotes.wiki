@@ -5,6 +5,17 @@
      * Performance Engineer
      * Performance Architect
 
+#### Performance Testing vs Performance Engineering
+* In Performance testing, testing cycle includes:
+  * Requirement gathering
+  * Scripting
+  * Execution 
+  * Result sharing 
+  * Report generation
+* Performance Engineering is a post Performance testing activity; that includes:
+  * Results analyia with the aim to find the performance bottlenecks 
+  * Solution is provided to resolve the identified issues.
+
 #### Application Architectures;
      * Traditional Application with 3 tier architecture
      * Single monolithic architecture
