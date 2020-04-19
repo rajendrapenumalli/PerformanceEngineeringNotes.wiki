@@ -44,6 +44,11 @@ _**Performance testing measures the quality attributes of the system, such as sa
      * Fail-Over Test
      * Endurance Test
 
+##### Performance Testing Tools
+    * JMeter    : Java Based
+    * locust.io : Python Based
+    * k6.io     : Java Script Based   
+
 ##### Performance Testing Procedure
 * Targets and Requirements:
   * Talk to stake holders (Product owners)
