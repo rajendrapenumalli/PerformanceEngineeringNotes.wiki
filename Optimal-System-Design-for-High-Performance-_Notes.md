@@ -6,7 +6,7 @@
 * Auto-Scaling
 * DB Sharding
 * Node Level:
-  * Heap settings
+  * Heap settings & GC Algorithems
   * Processor
   * Bandwidth
   * Disk Speed
