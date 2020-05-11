@@ -1,6 +1,8 @@
 ### NoSQL DB Classification
 ![NoSQL](https://github.com/rajendrapenumalli/PerformanceEngineeringNotes/blob/master/NoSQL.png)
 
+#### NoSQL DBs
+![NoSQL2](https://github.com/rajendrapenumalli/PerformanceEngineeringNotes/blob/master/NoSQL2.jpg)
 
 ### NoSQL_DBs (Not Only SQL database)
 * LIST OF NOSQL DMS
