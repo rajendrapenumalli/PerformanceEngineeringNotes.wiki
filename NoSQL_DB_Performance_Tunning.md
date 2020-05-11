@@ -1,3 +1,7 @@
+### NoSQL DB Classification
+![NoSQL](https://github.com/rajendrapenumalli/PerformanceEngineeringNotes/blob/master/NoSQL.png)
+
+
 ### NoSQL_DBs (Not Only SQL database)
 * LIST OF NOSQL DMS
   * Wide Column Store / Column Families
