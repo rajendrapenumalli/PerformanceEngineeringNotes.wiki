@@ -43,6 +43,12 @@ _**Performance testing measures the quality attributes of the system, such as sa
      * Stress Test
      * Fail-Over Test
      * Endurance Test
+##### PT tool Choosing is based on:
+* monitoring requirements?
+* Analysis Requirements?
+* Reporting Requirements?
+* Platform Requirements?
+* Team Skills?
 
 ##### Performance Testing Tools
     * JMeter    : Java Based
