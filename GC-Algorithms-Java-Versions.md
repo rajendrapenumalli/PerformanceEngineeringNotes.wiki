@@ -8,7 +8,7 @@
 1. Mark-sweep-compact
 1. Mark-copy
 
-### G1 GC
+### G1-GC Parameters / Tuning
 * We need to explicitly enable G1 GC in Java 8
   *  Explicitly set G1 GC in Java 8 if heap > 4G , from Java 9 onward its default
   *  Flag to enable in Java 8: `-XX:+UseG1GC   (Enables G1GC algorithm)`
