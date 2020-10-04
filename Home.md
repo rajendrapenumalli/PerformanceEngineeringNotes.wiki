@@ -136,7 +136,8 @@ Defining thresholds or Baselines:
 * App-dynamics
 * New relic
 
-
+### Sample Applications:
+* https://github.com/apoorva-joshi/EmployeeManagement
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
 * https://dzone.com/articles/gc-explained-parallel-collector?fromrel=true
