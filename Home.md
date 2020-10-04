@@ -138,6 +138,8 @@ Defining thresholds or Baselines:
 
 ### Sample Applications:
 * https://github.com/apoorva-joshi/EmployeeManagement
+* https://github.com/bezkoder/spring-boot-data-jpa-mysql
+
 ### References:
 * Java-Performance-Problems-Causes: https://github.com/rajendrapenumalli/PerformanceTesting_Engineering_Notes/wiki/Java-Performance-Problems-Causes
 * https://dzone.com/articles/gc-explained-parallel-collector?fromrel=true
